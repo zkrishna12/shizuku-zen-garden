@@ -17,7 +17,7 @@
       "localizations" : [
 
       ],
-      "name" : "MossRake+",
+      "name" : "Shizuku+",
       "subscriptions" : [
         {
           "adHocOffers" : [
@@ -34,13 +34,13 @@
           "localizations" : [
             {
               "description" : "Unlock all 7 soothing soundscapes, 4 themes, breathing guide, and mindful quotes at our special New Year price.",
-              "displayName" : "MossRake+ New Year Offer",
+              "displayName" : "Shizuku+ New Year Offer",
               "locale" : "en_US"
             }
           ],
-          "productID" : "com.mossrake.game.newyear",
+          "productID" : "net.htkenterprises.shizuku.newyear",
           "recurringSubscriptionPeriod" : "P1Y",
-          "referenceName" : "MossRake+ Annual (New Year Offer)",
+          "referenceName" : "Shizuku+ Annual (New Year Offer)",
           "subscriptionGroupID" : "21000001",
           "type" : "RecurringSubscription"
         },
@@ -59,13 +59,13 @@
           "localizations" : [
             {
               "description" : "Unlock all 7 soothing soundscapes, 4 themes, breathing guide, sleep timer, and all mindful quotes.",
-              "displayName" : "MossRake+ Annual",
+              "displayName" : "Shizuku+ Annual",
               "locale" : "en_US"
             }
           ],
-          "productID" : "com.mossrake.game.annual",
+          "productID" : "net.htkenterprises.shizuku.annual",
           "recurringSubscriptionPeriod" : "P1Y",
-          "referenceName" : "MossRake+ Annual (Regular)",
+          "referenceName" : "Shizuku+ Annual (Regular)",
           "subscriptionGroupID" : "21000001",
           "type" : "RecurringSubscription"
         }

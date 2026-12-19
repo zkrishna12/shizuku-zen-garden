@@ -7,8 +7,8 @@ final class SubscriptionManager: ObservableObject {
     static let shared = SubscriptionManager()
 
     // App Store Connect Product IDs (configure matching IDs in App Store Connect)
-    static let regularAnnualID = "com.mossrake.game.annual"       // $50.00 / year
-    static let newYearOfferID = "com.mossrake.game.newyear"       // $10.00 / year (New Year Special)
+    static let regularAnnualID = "net.htkenterprises.shizuku.annual"       // $50.00 / year
+    static let newYearOfferID = "net.htkenterprises.shizuku.newyear"       // $10.00 / year (New Year Special)
 
     @Published private(set) var products: [Product] = []
     @Published private(set) var isSubscribed: Bool = false
@@ -62,7 +62,7 @@ final class SubscriptionManager: ObservableObject {
                     let transaction = try checkVerified(verification)
                     isSubscribed = true
                     activePlanID = transaction.productID
-                    statusMessage = "Welcome to MossRake+."
+                    statusMessage = "Welcome to Shizuku+."
                     await transaction.finish()
                 case .userCancelled:
                     break

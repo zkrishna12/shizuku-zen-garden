@@ -29,7 +29,7 @@ struct AccountSheetView: View {
                                     .font(.system(size: 36))
                                     .foregroundStyle(BotanicalPalette.mossGreen)
                             }
-                            Text(auth.isSignedIn ? auth.displayName : "Welcome to MossRake")
+                            Text(auth.isSignedIn ? auth.displayName : "Welcome to Shizuku")
                                 .font(.system(size: 20, weight: .semibold, design: .serif))
                                 .foregroundStyle(theme.inkColor)
                             Text(auth.isSignedIn ? (auth.email ?? "Signed in") : "Sign in to sync your calm profile & membership")
@@ -49,7 +49,7 @@ struct AccountSheetView: View {
                                         Image(systemName: subscription.isSubscribed ? "sparkles" : "tag.fill")
                                             .font(.system(size: 12))
                                             .foregroundStyle(BotanicalPalette.mossGreen)
-                                        Text(subscription.isSubscribed ? "MossRake+ Active" : "New Year Offer · 80% Off")
+                                        Text(subscription.isSubscribed ? "Shizuku+ Active" : "New Year Offer · 80% Off")
                                             .font(.system(size: 13, weight: .semibold, design: .rounded))
                                             .foregroundStyle(theme.inkColor)
                                     }

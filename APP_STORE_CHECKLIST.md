@@ -1,34 +1,60 @@
-# MossRake — Final App Store Submission Guide
+# Shizuku — Calm Sand & Sounds · App Store Submission Guide
 
-Everything technical is already built and verified in this project — including **Sign in with Apple** entitlements, **StoreKit 2** (`$50/yr` regular & `$10/yr` New Year Offer), a shared Xcode scheme with `MossRake.storekit` attached, export compliance (`ITSAppUsesNonExemptEncryption = false`), photo save permission, and ready-to-host **Privacy Policy** & **Support** HTML pages.
-
----
-
-## Only 4 Things You Need to Fill In
-
-1. **Apple Developer Team & Unique Bundle ID** (in Xcode → *Signing & Capabilities*):
-   - Select your paid Apple Developer **Team**
-   - Change Bundle ID if `com.mossrake.game` is already taken (e.g., `com.yourname.mossrake`)
-2. **Support Email & Hosted Policy URLs**:
-   - Replace `YOUR_SUPPORT_EMAIL` inside [docs/privacy-policy.html](file:///Users/tanvikaheramb/.gemini/antigravity/scratch/MossRake/docs/privacy-policy.html) and [docs/support.html](file:///Users/tanvikaheramb/.gemini/antigravity/scratch/MossRake/docs/support.html).
-   - Host the `docs/` folder (e.g., GitHub Pages or Netlify) and put the live Privacy Policy URL into [PaywallSheetView.swift](file:///Users/tanvikaheramb/.gemini/antigravity/scratch/MossRake/MossRake/Views/PaywallSheetView.swift) (replacing `https://example.com/mossrake-privacy`).
-3. **Create the 2 Subscriptions in App Store Connect**:
-   - Subscription Group: `MossRake+`
-   - `com.mossrake.game.newyear` → **\$10.00 / year** (New Year Offer)
-   - `com.mossrake.game.annual` → **\$50.00 / year** (Regular Annual)
-4. **Upload Screenshots & Press Submit**:
-   - In Xcode: select **Any iOS Device (arm64)** → **Product → Archive** → **Distribute App → App Store Connect → Upload**.
-   - In App Store Connect: upload 6.7" iPhone (and optional 13" iPad) screenshots, paste the metadata below, and click **Submit for Review**.
+Everything technical is built, rebranded to **Shizuku**, and verified with a clean **Release iOS device (`arm64`)** build:
+- **Bundle ID:** `net.htkenterprises.shizuku`
+- **Display Name:** `Shizuku`
+- **Subscriptions:** `net.htkenterprises.shizuku.newyear` (`$10.00/yr`) & `net.htkenterprises.shizuku.annual` (`$50.00/yr`)
+- **Sign in with Apple entitlement:** `MossRake/MossRake.entitlements`
+- **Privacy Manifest:** `MossRake/PrivacyInfo.xcprivacy` (`CA92.1` for `UserDefaults`, no tracking, no collected data)
+- **Export Compliance:** `ITSAppUsesNonExemptEncryption = false`
+- **Support Email:** `support@htkenterprises.net`
+- **Privacy Policy & Support HTML:** `docs/privacy-policy.html` & `docs/support.html`
 
 ---
 
-## Ready-to-Paste App Store Metadata
+## App Store Connect Metadata (Ready to Paste)
 
-- **Name:** `MossRake`
-- **Subtitle:** `Calm Zen Sand Garden & Sounds`
+- **Name:** `Shizuku`
+- **Subtitle (≤30 chars):** `Calm Sand & Sounds`
 - **Primary Category:** `Games` → `Simulation`
+- **Secondary Category (optional):** `Health & Fitness`
 - **Age Rating:** `4+`
-- **Promotional Text:**
-  > Rake morning sand, place mossy stones, listen to 7 soothing soundscapes, and pause for a mindful breath. Claim the New Year Offer: $10/yr (80% off $50/yr).
-- **Keywords:**
-  > zen,garden,sand,rake,calm,relax,meditation,breathing,sounds,rain,mindful,stress,cozy,sleep,flute
+- **Privacy Policy URL:** `https://htkenterprises.net/shizuku/privacy-policy.html` *(host `docs/` here)*
+- **Support URL:** `https://htkenterprises.net/shizuku/support.html`
+- **Privacy Label:** `Data Not Collected` (all garden saves stay on-device in `UserDefaults`)
+
+### Promotional Text (≤170 chars)
+> Rake sunlit sand, place mossy stones, listen to 7 soothing soundscapes, and pause for a mindful breath. New Year Offer: $10/yr (80% off $50/yr).
+
+### Keywords (≤100 chars)
+> zen,garden,sand,rake,calm,relax,meditation,breathing,sounds,rain,mindful,stress,cozy,sleep,flute
+
+### Description
+> Step into **Shizuku**, a serene botanical zen garden designed to calm the mind and soothe the senses.
+>
+> Drag your fingers across embossed cream sand with a bamboo rake, arrange mineral-speckled river pebbles, paint swaying moss tufts and tiny blossoms, and send dewy ripples drifting outward. No scores, no ads, no timers—just quiet tactile calm.
+>
+> **Features:**
+> - **Real-time embossed sand engine** with directional morning sunlight and fine mineral grain
+> - **5 tactile tools:** Rake (3, 5, and 7-tine), Smooth, Stone, Moss, and Ripple
+> - **7 soothing procedural soundscapes:** Morning Breeze, Gentle Rain, Singing Bowl, Forest Flute, Music Box, Ocean Tide, and Evening Lullaby
+> - **Mindful Moments:** 14 curated positive quotes paired with gentle meditative reflections and attributed authors
+> - **Guided 4-7-8 Breathing Mode** with calm visual pacing and ripple cues
+> - **4 lighting themes:** Morning, Golden Hour, Soft Mist, and Twilight
+> - **Sleep Timer** (`5`, `15`, or `30 min`) with a soft fade to silence
+> - **Living garden charm:** fluttering morning butterfly (tap to sparkle!), swaying canopy leaf shadows, drifting petals, and glistening dewdrops
+> - **Core Haptics**, Undo, Save Garden Photo, Fullscreen Zen Mode, and automatic on-device persistence
+
+---
+
+## Final 3 Clicks in Xcode & App Store Connect
+
+1. In **Xcode → Signing & Capabilities** (already open): select your **Team** (`Krishnaswamy Muniyandi`).
+2. Select **Any iOS Device (arm64)** → **Product → Archive** → **Distribute App → App Store Connect → Upload**.
+3. In **App Store Connect**:
+   - Create the subscription group **`Shizuku+`** with:
+     - `net.htkenterprises.shizuku.newyear` → **$10.00 / year** (New Year Offer)
+     - `net.htkenterprises.shizuku.annual` → **$50.00 / year** (Regular Annual)
+   - Upload the screenshots from `AppStoreScreenshots/`.
+   - Host `docs/` at `https://htkenterprises.net/shizuku/` (or update the Privacy Policy URL in `PaywallSheetView.swift` if hosted elsewhere).
+   - Click **Submit for Review**.

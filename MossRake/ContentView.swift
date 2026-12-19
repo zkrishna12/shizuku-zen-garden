@@ -241,7 +241,7 @@ struct ContentView: View {
                 Circle()
                     .fill(activeTheme.isDark ? Color(red: 0.92, green: 0.85, blue: 0.62) : BotanicalPalette.mossGreen)
                     .frame(width: 8, height: 8)
-                Text("MossRake")
+                Text("Shizuku")
                     .font(.system(size: 15, weight: .semibold, design: .serif))
                     .foregroundStyle(activeTheme.inkColor)
             }
@@ -353,7 +353,7 @@ struct ContentView: View {
 
                 // More Features Menu (Account, Offer, Themes, Wind Gust, Haptics, Share, Zen Mode, Reset)
                 Menu {
-                    Section("Account & MossRake+") {
+                    Section("Account & Shizuku+") {
                         Button {
                             showAccountSheet = true
                         } label: {
@@ -363,7 +363,7 @@ struct ContentView: View {
                             showPaywallSheet = true
                         } label: {
                             Label(
-                                subscriptionManager.isSubscribed ? "MossRake+ Active" : "New Year Offer · $10/yr (80% off)",
+                                subscriptionManager.isSubscribed ? "Shizuku+ Active" : "New Year Offer · $10/yr (80% off)",
                                 systemImage: "sparkles"
                             )
                         }

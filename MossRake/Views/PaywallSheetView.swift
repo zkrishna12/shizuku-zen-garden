@@ -34,7 +34,7 @@ struct PaywallSheetView: View {
                                 .padding(.vertical, 5)
                                 .background(BotanicalPalette.mossGreen, in: Capsule())
 
-                            Text("MossRake+")
+                            Text("Shizuku+")
                                 .font(.system(size: 28, weight: .semibold, design: .serif))
                                 .foregroundStyle(theme.inkColor)
 
@@ -146,7 +146,7 @@ struct PaywallSheetView: View {
                             HStack(spacing: 16) {
                                 Link("Terms of Use", destination: URL(string: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/")!)
                                 Text("·").foregroundStyle(theme.subtleInkColor)
-                                Link("Privacy Policy", destination: URL(string: "https://example.com/mossrake-privacy")!)
+                                Link("Privacy Policy", destination: URL(string: "https://htkenterprises.net/shizuku/privacy-policy.html")!)
                             }
                             .font(.system(size: 11, weight: .medium, design: .rounded))
                             .foregroundStyle(theme.subtleInkColor)
@@ -156,7 +156,7 @@ struct PaywallSheetView: View {
                     .padding(20)
                 }
             }
-            .navigationTitle("MossRake+")
+            .navigationTitle("Shizuku+")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {
