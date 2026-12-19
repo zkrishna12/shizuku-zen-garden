@@ -146,7 +146,7 @@ struct PaywallSheetView: View {
                             HStack(spacing: 16) {
                                 Link("Terms of Use", destination: URL(string: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/")!)
                                 Text("·").foregroundStyle(theme.subtleInkColor)
-                                Link("Privacy Policy", destination: URL(string: "https://htkenterprises.net/shizuku/privacy-policy.html")!)
+                                Link("Privacy Policy", destination: URL(string: "https://zkrishna12.github.io/shizuku-zen-garden/privacy-policy.html")!)
                             }
                             .font(.system(size: 11, weight: .medium, design: .rounded))
                             .foregroundStyle(theme.subtleInkColor)
