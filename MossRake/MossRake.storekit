@@ -1,0 +1,79 @@
+{
+  "identifier" : "E4C91A12-0001-4000-8000-MOSSRAKE0001",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+
+  ],
+  "settings" : {
+    "_applicationInternalID" : "6700000001",
+    "_developerTeamID" : "TEAMID1234",
+    "_lastSynchronizedDate" : 756280000.0
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21000001",
+      "localizations" : [
+
+      ],
+      "name" : "MossRake+",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "10.00",
+          "familyShareable" : true,
+          "groupNumber" : 1,
+          "internalID" : "31000001",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Unlock all 7 soothing soundscapes, 4 themes, breathing guide, and mindful quotes at our special New Year price.",
+              "displayName" : "MossRake+ New Year Offer",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.mossrake.game.newyear",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "MossRake+ Annual (New Year Offer)",
+          "subscriptionGroupID" : "21000001",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "50.00",
+          "familyShareable" : true,
+          "groupNumber" : 1,
+          "internalID" : "31000002",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Unlock all 7 soothing soundscapes, 4 themes, breathing guide, sleep timer, and all mindful quotes.",
+              "displayName" : "MossRake+ Annual",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.mossrake.game.annual",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "MossRake+ Annual (Regular)",
+          "subscriptionGroupID" : "21000001",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}
