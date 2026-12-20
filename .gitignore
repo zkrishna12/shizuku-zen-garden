@@ -8,3 +8,9 @@ DerivedData/
 *.xcuserstate
 xcuserdata/
 .DS_Store
+
+# Android release signing secrets (NEVER commit)
+android/keystore/
+android/keystore.properties
+*.jks
+*.keystore
