@@ -955,13 +955,14 @@ fun ShizukuApp(billingManager: BillingManager, storage: GardenStorage, haptics: 
 
 @Composable
 private fun HudCircleButton(icon: ImageVector, bg: Color, border: Color, tint: Color, onClick: () -> Unit) {
-    IconButton(
-        onClick = onClick,
+    Box(
+        contentAlignment = Alignment.Center,
         modifier = Modifier
             .size(36.dp)
             .clip(CircleShape)
             .background(bg)
             .border(0.8.dp, border, CircleShape)
+            .clickable(onClick = onClick)
     ) {
         Icon(icon, null, tint = tint, modifier = Modifier.size(18.dp))
     }
