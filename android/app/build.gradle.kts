@@ -18,8 +18,8 @@ android {
     applicationId = "net.htkenterprises.shizuku"
     minSdk = 26
     targetSdk = 36
-    versionCode = 1
-    versionName = "1.0"
+    versionCode = 2
+    versionName = "1.0.1"
   }
 
   signingConfigs {
@@ -84,8 +84,8 @@ dependencies {
   implementation(libs.androidx.compose.material3)
   implementation("androidx.compose.material:material-icons-extended")
 
-  // Google Play Billing (Shizuku+ subscriptions)
-  implementation("com.android.billingclient:billing-ktx:7.1.1")
+  // Google Play Billing (Shizuku+ subscriptions — v8 required by Play Console)
+  implementation("com.android.billingclient:billing-ktx:8.0.0")
   // Tooling
   debugImplementation(libs.androidx.compose.ui.tooling)
   // Instrumented tests
