@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HTK Enterprises — Beta Tester Hub</title>
+  <style>
+    :root {
+      --bg: #f4efe6;
+      --card: rgba(255, 255, 255, 0.78);
+      --ink: #384036;
+      --muted: #6c7468;
+      --moss: #5c7d54;
+      --moss-dark: #496642;
+      --border: rgba(92, 125, 84, 0.22);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Georgia, serif;
+      background: radial-gradient(circle at top left, #fbf8f1, var(--bg));
+      color: var(--ink);
+      line-height: 1.6;
+      padding: 40px 20px 64px;
+    }
+    .wrap { max-width: 680px; margin: 0 auto; }
+    .badge {
+      display: inline-block;
+      background: rgba(92, 125, 84, 0.14);
+      color: var(--moss-dark);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { font-family: Georgia, serif; font-size: 2rem; margin: 0 0 10px; color: #2b3329; }
+    p.lead { color: var(--muted); margin: 0 0 28px; font-size: 1.02rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 18px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.045);
+    }
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--moss);
+      color: #fff;
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-right: 8px;
+    }
+    h2 { font-size: 1.15rem; margin: 0 0 8px; display: flex; align-items: center; }
+    p.desc { margin: 0 0 16px; color: var(--muted); font-size: 0.95rem; }
+    .btn {
+      display: inline-block;
+      background: var(--moss);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.94rem;
+      padding: 12px 20px;
+      border-radius: 12px;
+      margin: 4px 8px 4px 0;
+      transition: background 0.15s ease;
+    }
+    .btn:hover { background: var(--moss-dark); }
+    .btn.secondary {
+      background: #fff;
+      color: var(--moss-dark);
+      border: 1px solid var(--border);
+    }
+    .btn.secondary:hover { background: #f1f5ef; }
+    .note {
+      font-size: 0.86rem;
+      color: var(--muted);
+      text-align: center;
+      margin-top: 26px;
+    }
+    .note a { color: var(--moss-dark); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="badge">Early Access · Google Play Closed Beta</span>
+    <h1>HTK Enterprises Beta Tester Hub</h1>
+    <p class="lead">Thank you for helping us test our Android apps! Join once and keep each app installed for <strong>14 days</strong> to unlock our public Google Play launch.</p>
+
+    <div class="card">
+      <h2><span class="step-num">1</span>Join the Tester Group</h2>
+      <p class="desc">Click below using the Google Account logged into Google Play on your Android phone. Anyone can join in one tap.</p>
+      <a class="btn" href="https://groups.google.com/g/shizuku-testers" target="_blank" rel="noopener">Join Google Group</a>
+    </div>
+
+    <div class="card">
+      <h2><span class="step-num">2</span>Opt In &amp; Install Our Apps</h2>
+      <p class="desc">Tap each link below, press <strong>Become a tester</strong>, then install from Google Play. Please open each app briefly every few days.</p>
+      <div>
+        <a class="btn" href="https://play.google.com/apps/testing/net.htkenterprises.shizuku" target="_blank" rel="noopener">Shizuku Zen Garden (Calm Sand &amp; Sounds)</a>
+        <a class="btn secondary" href="https://play.google.com/apps/testing/com.htkluxury.app" target="_blank" rel="noopener">HTK Organic Store</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2><span class="step-num">3</span>Share Quick Feedback</h2>
+      <p class="desc">Spot a bug, layout glitch, or feature idea? Send us a short note—every reply helps us polish the final release.</p>
+      <a class="btn secondary" href="mailto:support@htkenterprises.net?subject=Beta%20Feedback%20%E2%80%94%20Shizuku%20%2F%20HTK">Email support@htkenterprises.net</a>
+      <a class="btn secondary" href="https://zkrishna12.github.io/shizuku-zen-garden/privacy-policy.html" target="_blank" rel="noopener">Privacy Policy</a>
+    </div>
+
+    <p class="note">
+      Questions? Reach us at <a href="mailto:support@htkenterprises.net">support@htkenterprises.net</a><br/>
+      Testing takes just 2 minutes to join—thank you for supporting independent apps!
+    </p>
+  </div>
+</body>
+</html>
